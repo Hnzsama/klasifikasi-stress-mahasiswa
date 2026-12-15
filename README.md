@@ -9,6 +9,7 @@ Dikembangkan untuk Program Studi D-4 Manajemen Informatika, Fakultas Vokasi, Uni
 
 ```text
 ├── app.py                      # Server Web Interaktif (Flask)
+├── requirements.txt            # Daftar dependensi Python
 ├── templates/                  # Tampilan UI Web (HTML + Tailwind CSS + FontAwesome)
 │   └── index.html
 ├── documents/                  # Dokumen naskah akademik final (.docx)
@@ -36,10 +37,63 @@ Dikembangkan untuk Program Studi D-4 Manajemen Informatika, Fakultas Vokasi, Uni
 
 ---
 
+## ⚙️ Instalasi & Setup Virtual Environment (`venv`)
+
+Pastikan **Python 3.9+** sudah terpasang di perangkat Anda.
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/Hnzsama/klasifikasi-stress-mahasiswa.git
+cd klasifikasi-stress-mahasiswa
+```
+
+### 2. Buat Virtual Environment (`venv`)
+- **Linux / macOS / WSL:**
+  ```bash
+  python3 -m venv venv
+  ```
+- **Windows (CMD / PowerShell):**
+  ```powershell
+  python -m venv venv
+  ```
+
+### 3. Aktifkan Virtual Environment
+- **Linux / macOS / WSL:**
+  ```bash
+  source venv/bin/activate
+  ```
+- **Windows (PowerShell):**
+  ```powershell
+  .\venv\Scripts\Activate.ps1
+  ```
+- **Windows (Command Prompt / CMD):**
+  ```cmd
+  venv\Scripts\activate.bat
+  ```
+  *(Jika berhasil aktif, akan muncul prefix `(venv)` di awal baris terminal.)*
+
+### 4. Install Dependensi
+```bash
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+Untuk keluar dari virtual environment setelah selesai, jalankan:
+```bash
+deactivate
+```
+
+---
+
 ## 🚀 Menjalankan Web Aplikasi Interaktif
 
-Aplikasi web kuesioner stres dapat dijalankan langsung dengan perintah:
+Pastikan `venv` sudah aktif, lalu jalankan:
 
+```bash
+python app.py
+```
+
+Atau langsung tanpa mengaktifkan `venv` (Linux/WSL):
 ```bash
 ./venv/bin/python3 app.py
 ```
